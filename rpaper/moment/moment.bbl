@@ -5,6 +5,11 @@ Blinnikov, S. and Moessner, R. (1998).
 \newblock Expansions for nearly gaussian distributions.
 \newblock {\em Astronomy and Astrophysics Supplement Series}, 130(1):193--205.
 
+\bibitem[Bujack et~al., 2025]{bujack2025}
+Bujack, R., Shinkle, E., Allen, A., Suk, T., and Lubbers, N. (2025).
+\newblock Flexible moment-invariant bases from irreducible tensors.
+\newblock arXiv preprint arXiv:2503.21939.
+
 \bibitem[Chan et~al., 1983]{chan1983}
 Chan, T.~F., Golub, G.~H., and LeVeque, R.~J. (1983).
 \newblock Algorithms for computing the sample variance: Analysis and recommendations.
@@ -99,6 +104,12 @@ Wickham, H. (2015).
 Zavez, K. and Harel, O. (2025).
 \newblock Teaching statistical concepts using computing tools: A review of the literature.
 \newblock {\em Journal of Statistics and Data Science Education}, pages 1--12.
+\newblock Advance online publication.
+
+\bibitem[Zhu et~al., 2025]{zhu2025}
+Zhu, X., Yu, L., Huang, J., Liu, J., and Zhu, L. (2025).
+\newblock Moment deviation subspaces of dimension reduction for high-dimensional data with change structure.
+\newblock {\em Statistica Sinica}.
 \newblock Advance online publication.
 
 \end{thebibliography}
