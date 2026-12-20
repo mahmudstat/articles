@@ -100,7 +100,9 @@ things must both happen or anonymization silently regresses:
 
 ## JSDSE compliance already satisfied — don't undo silently
 
-Checked directly against `jsdse_instr.txt` and the official template:
+Checked directly against `jsdse_instr.txt` and the official template: 
+
+This txt is copied from https://www.tandfonline.com/action/authorSubmission?journalCode=ujse20&show=instructions#prep
 
 - Abstract: unstructured, ≤200 words, no citations, no math notation.
 - Keywords: 3–6, none repeating a word from the title.

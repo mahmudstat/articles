@@ -1,4 +1,4 @@
-approximation = নমুনা/ আসন্ন মান
+approximation = নমুনা/ আসন্ন মান, মোটামুটি চিত্র
 derived = লব্ধ
 formulate = সূত্রায়িত করা / সূত্রবদ্ধ করা
 grain = খণ্ড

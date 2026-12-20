@@ -489,7 +489,7 @@ The rule needs only the raw moments already tabulated and the shift. Here $a = 0
       &\quad + 3\left(mp - mp^2 + m^2p^2\right)(-mp) + 3(mp)(-mp)^2 + (-mp)^3 \\
       &= mp(1-p)(1-2p).
 \end{align*}
-\item \textbf{Fourth central moment.} With $b = -mp$ the rule gives
+\item \textbf{Fourth central moment.}
 \begin{align*}
 \mu_4 &\equiv a^4+4a^3b+6a^2b^2+4ab^3+b^4 \\
       &\equiv \mu'_4(0) + 4\mu'_3(0)b + 6\mu'_2(0)b^2 + 4\mu'_1(0)b^3 + b^4 \\
@@ -557,7 +557,7 @@ That the same device runs in both directions, with only the sign of $b$ changed,
 
 \subsection{Design}
 
-We provide an R package, \texttt{convmoment}, implementing the rule in R \citep{rcore2024}; the package was developed following standard practice for R package structure and documentation \citep{wickham2015}. The primary design goal is pedagogical rather than computational: the code is written to look like the rule as taught, so that a student reading the source sees the same three ingredients---binomial coefficients, moments, powers of $b$---that they used by hand. The package, its vignette, and the replication script are distributed together so that the materials can be re-run and adapted by other instructors \citep{dogucu2022}.
+We provide an R package, \texttt{convmoment}, implementing the rule in R Programming Language \citep{rcore2024}; the package was developed following standard practice for R package structure and documentation \citep{wickham2015}. The primary design goal is pedagogical rather than computational: the code is written to look like the rule as taught, so that a student reading the source sees the same three ingredients---binomial coefficients, moments, powers of $b$---that they used by hand. The package, its vignette, and the replication script are distributed together so that the materials can be re-run and adapted by other instructors for reproducible works. \citep{dogucu2022}.
 
 \begin{verbatim}
 get_moments <- function(x, a = 0, K) {
@@ -630,7 +630,7 @@ There, we can easily convert to and from raw and central moments.
 
 \subsection{What the Approach Achieves}
 
-The gain is not that a difficult result becomes available---the result was never difficult---but that a scattered topic becomes a single one. A student who has learned the origin-shift rule has learned something with the right shape: one operation, one parameter, three familiar special cases, extensible to any order with a tool (Pascal's triangle) they already possess. A student who has learned the textbook formula list has learned five things that will decay independently.
+The gain is not that a difficult result becomes available---the result was never difficult---but that a scattered topic becomes a single one. A student who has learned the origin-shift rule has learned something with the right shape: one operation, one parameter, three familiar special cases, extensible to any order with known knowledge. A student who has learned the textbook formula list has learned five things that will decay independently.
 
 There is a secondary benefit worth naming. Because the rule is derived in three lines from the binomial theorem, it models the habit we want students to have---that a forgotten formula should be re-derived rather than looked up. The formula-list presentation actively teaches the opposite.
 

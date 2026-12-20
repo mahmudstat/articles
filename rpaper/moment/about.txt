@@ -9,6 +9,20 @@ orcid: 0000-0003-2814-8798
 Acknowledgment: None
 Disclosure: No funding
 
+## Notes
+
+1. The template.pdf doesn't have any corresponding author, so I can't know how to put it for a single-authored paper, like mine.
+2. Abstract is 204 words (should be 200)
+3. 1.1 may we replace or with =
+Author info and corresponding author info above abstract looks clumsy (duplicate info). template/template.pdf doesn't have corresponding author info.
+4. 1.2 starting covers Only central moments.
+5. 1.4 Does the title reflect the content properly?
+6. 3.1 Why do we have (X-k), while our method avoids negative sign (we expand (a+b)^r)
+7. 3.2 "The coefficients come from Pascal’s triangle"--this concept is repeated in the section
+8. "...but no polynomial was expanded"--is it true? We did expand binomial theorem.
+9. 3.4 We may show the corresponding binomial forms on the right (may be separated by a |), unless that's against journal policy.
+10. Section 5: Named Distributions or Theoretical Distributions. What's the better word?
+
 JSDSE refs ALREADY CITED (note: these are about computing/reproducibility
 in teaching, NOT mnemonics -- originally mislabelled):
 
